@@ -61,7 +61,16 @@ const userSchema = new Schema(
         loggedIn: {
             type: Boolean,
             default: false
+        },
+
+        resetPasswordToken: {
+            type: String
+        },
+
+        resetPasswordExpires: {
+            type: Date
         }
+        
     },
 
     {
